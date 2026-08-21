@@ -1,0 +1,2314 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>LEAP Academy Burewala | Quality Education</title>
+
+<meta name="description"
+content="LEAP Academy Burewala - Quality education, academic programs, entry test preparation and student development.">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+:root{
+    --blue:#073b73;
+    --dark:#06284d;
+    --light:#f4f8fc;
+    --gold:#f5b82e;
+    --white:#ffffff;
+    --text:#26384d;
+    --muted:#6b7b8f;
+}
+
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    color:var(--text);
+    line-height:1.6;
+    background:#fff;
+}
+
+a{
+    text-decoration:none;
+}
+
+.container{
+    width:90%;
+    max-width:1180px;
+    margin:auto;
+}
+
+section{
+    padding:90px 0;
+}
+
+/* ================= NAVBAR ================= */
+
+header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:1000;
+    background:rgba(6,40,77,.97);
+    box-shadow:0 4px 20px rgba(0,0,0,.15);
+}
+
+nav{
+    min-height:75px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.logo{
+    color:white;
+    font-size:25px;
+    font-weight:800;
+}
+
+.logo span{
+    color:var(--gold);
+}
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:23px;
+}
+
+.nav-links a{
+    color:white;
+    font-size:14px;
+    font-weight:600;
+}
+
+.nav-links a:hover{
+    color:var(--gold);
+}
+
+.apply{
+    background:var(--gold);
+    color:var(--dark)!important;
+    padding:11px 18px;
+    border-radius:7px;
+}
+
+.menu{
+    display:none;
+    border:0;
+    background:none;
+    color:white;
+    font-size:28px;
+    cursor:pointer;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    min-height:760px;
+    padding-top:75px;
+    display:flex;
+    align-items:center;
+
+    background:
+    linear-gradient(
+        rgba(3,29,58,.90),
+        rgba(3,29,58,.68)
+    ),
+    url("https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1800&q=85");
+
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+
+.hero-content{
+    max-width:780px;
+}
+
+.hero-tag{
+    color:var(--gold);
+    font-weight:bold;
+    letter-spacing:3px;
+    font-size:14px;
+}
+
+.hero h1{
+    font-size:62px;
+    line-height:1.08;
+    margin:20px 0;
+}
+
+.hero h1 span{
+    color:var(--gold);
+}
+
+.hero p{
+    font-size:18px;
+    color:#e3edf8;
+    max-width:700px;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:13px 24px;
+    border-radius:8px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+.btn-primary{
+    background:var(--gold);
+    color:var(--dark);
+}
+
+.btn-outline{
+    border:2px solid white;
+    color:white;
+    margin-left:10px;
+}
+
+.btn-outline:hover{
+    background:white;
+    color:var(--dark);
+}
+
+.hero-info{
+    display:flex;
+    flex-wrap:wrap;
+    gap:25px;
+    margin-top:30px;
+    color:#d8e6f5;
+}
+
+/* ================= QUICK CARDS ================= */
+
+.quick{
+    margin-top:-60px;
+    position:relative;
+    z-index:2;
+}
+
+.quick-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:28px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 12px 35px rgba(6,40,77,.13);
+}
+
+.icon{
+    font-size:35px;
+    margin-bottom:10px;
+}
+
+.card h3{
+    color:var(--dark);
+    margin-bottom:8px;
+}
+
+.card p{
+    color:var(--muted);
+    font-size:14px;
+}
+
+/* ================= SECTION TITLE ================= */
+
+.section-title{
+    text-align:center;
+    max-width:750px;
+    margin:0 auto 45px;
+}
+
+.section-title small{
+    color:#1261a0;
+    font-weight:bold;
+    letter-spacing:2px;
+}
+
+.section-title h2{
+    color:var(--dark);
+    font-size:40px;
+    margin:8px 0;
+}
+
+.section-title p{
+    color:var(--muted);
+}
+
+/* ================= ABOUT ================= */
+
+#about{
+    background:var(--light);
+}
+
+.about-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:55px;
+    align-items:center;
+}
+
+.about-image{
+    height:480px;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 15px 40px rgba(6,40,77,.15);
+}
+
+.about-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.about-content h2{
+    color:var(--dark);
+    font-size:40px;
+    margin:10px 0 18px;
+}
+
+.about-content p{
+    color:var(--muted);
+    margin-bottom:15px;
+}
+
+.checks{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:12px;
+    margin:25px 0;
+}
+
+.check{
+    font-weight:bold;
+}
+
+.check::before{
+    content:"✓";
+    color:#1261a0;
+    margin-right:8px;
+}
+
+/* ================= WHY LEAP ================= */
+
+.feature-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+}
+
+.feature{
+    background:white;
+    border:1px solid #e2eaf3;
+    border-radius:16px;
+    padding:30px;
+    transition:.3s;
+}
+
+.feature:hover{
+    transform:translateY(-7px);
+    box-shadow:0 12px 30px rgba(6,40,77,.12);
+}
+
+.feature h3{
+    color:var(--dark);
+    margin-bottom:8px;
+}
+
+.feature p{
+    color:var(--muted);
+    font-size:14px;
+}
+
+/* ================= PROGRAMS ================= */
+
+#programs{
+    background:var(--light);
+}
+
+.program-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+}
+
+.program{
+    background:white;
+    border-radius:16px;
+    overflow:hidden;
+    box-shadow:0 8px 25px rgba(6,40,77,.09);
+    transition:.3s;
+}
+
+.program:hover{
+    transform:translateY(-5px);
+}
+
+.program-image{
+    height:200px;
+    overflow:hidden;
+}
+
+.program-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:.3s;
+}
+
+.program:hover img{
+    transform:scale(1.06);
+}
+
+.program-content{
+    padding:24px;
+}
+
+.program-content h3{
+    color:var(--dark);
+    margin-bottom:8px;
+}
+
+.program-content p{
+    color:var(--muted);
+    font-size:14px;
+    margin-bottom:15px;
+}
+
+.learn{
+    color:#1261a0;
+    font-weight:bold;
+}
+
+/* ================= ADMISSION ================= */
+
+#admissions{
+    background:linear-gradient(135deg,#06284d,#1261a0);
+    color:white;
+}
+
+#admissions .section-title h2{
+    color:white;
+}
+
+#admissions .section-title p{
+    color:#d9e6f3;
+}
+
+.steps{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.step{
+    padding:28px;
+    text-align:center;
+    background:rgba(255,255,255,.08);
+    border-radius:16px;
+}
+
+.step-number{
+    width:48px;
+    height:48px;
+    display:grid;
+    place-items:center;
+    margin:auto auto 15px;
+    border-radius:50%;
+    background:var(--gold);
+    color:var(--dark);
+    font-weight:bold;
+    font-size:18px;
+}
+
+/* ================= FORM ================= */
+
+.form{
+    max-width:900px;
+    margin:auto;
+    background:white;
+    padding:35px;
+    border-radius:18px;
+    box-shadow:0 12px 35px rgba(6,40,77,.12);
+}
+
+.form-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:18px;
+}
+
+.form-group{
+    display:flex;
+    flex-direction:column;
+}
+
+.full{
+    grid-column:1/-1;
+}
+
+label{
+    font-size:14px;
+    font-weight:bold;
+    color:var(--dark);
+}
+
+input,
+select,
+textarea{
+    margin-top:6px;
+    padding:13px;
+    border:1px solid #d7e1ec;
+    border-radius:7px;
+    font-size:15px;
+    font-family:inherit;
+    outline:none;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+    border-color:#1261a0;
+}
+
+textarea{
+    min-height:130px;
+    resize:vertical;
+}
+
+/* ================= FACULTY ================= */
+
+.faculty-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+}
+
+.faculty{
+    background:white;
+    border-radius:16px;
+    overflow:hidden;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(6,40,77,.10);
+}
+
+.faculty-image{
+    height:250px;
+    background:#e6f0fa;
+    display:grid;
+    place-items:center;
+    font-size:75px;
+}
+
+.faculty-content{
+    padding:22px;
+}
+
+.faculty-content p{
+    color:var(--muted);
+}
+
+/* ================= GALLERY ================= */
+
+#gallery{
+    background:var(--light);
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:18px;
+}
+
+.gallery-item{
+    height:220px;
+    overflow:hidden;
+    border-radius:14px;
+}
+
+.gallery-item img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:.3s;
+}
+
+.gallery-item:hover img{
+    transform:scale(1.08);
+}
+
+/* ================= STATS ================= */
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.stat{
+    background:white;
+    text-align:center;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 8px 25px rgba(6,40,77,.08);
+}
+
+.stat h3{
+    font-size:36px;
+    color:#1261a0;
+}
+
+.stat p{
+    color:var(--muted);
+}
+
+/* ================= FAQ ================= */
+
+.faq{
+    max-width:850px;
+    margin:auto;
+}
+
+.faq-item{
+    border-bottom:1px solid #dce5ee;
+}
+
+.faq-question{
+    width:100%;
+    padding:19px 5px;
+    border:0;
+    background:none;
+    cursor:pointer;
+    text-align:left;
+    display:flex;
+    justify-content:space-between;
+    font-size:16px;
+    font-weight:bold;
+    color:var(--dark);
+}
+
+.faq-answer{
+    display:none;
+    color:var(--muted);
+    padding:0 5px 20px;
+}
+
+.faq-item.active .faq-answer{
+    display:block;
+}
+
+/* ================= CONTACT ================= */
+
+#contact{
+    background:var(--light);
+}
+
+.contact-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+}
+
+.contact-box{
+    background:var(--dark);
+    color:white;
+    padding:35px;
+    border-radius:18px;
+}
+
+.contact-box h3{
+    font-size:27px;
+    margin-bottom:20px;
+}
+
+.contact-info{
+    padding:16px 0;
+    border-bottom:1px solid rgba(255,255,255,.14);
+}
+
+.contact-info strong{
+    display:block;
+    color:var(--gold);
+    margin-bottom:4px;
+}
+
+.map{
+    width:100%;
+    height:390px;
+    border:0;
+    border-radius:18px;
+}
+
+/* ================= CTA ================= */
+
+.cta{
+    background:var(--gold);
+    text-align:center;
+    padding:65px 0;
+}
+
+.cta h2{
+    color:var(--dark);
+    font-size:40px;
+}
+
+.cta p{
+    margin:10px 0 22px;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    background:#041a32;
+    color:#c7d6e5;
+    padding:55px 0 20px;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:1.5fr 1fr 1fr 1.2fr;
+    gap:35px;
+}
+
+footer h3{
+    color:white;
+    margin-bottom:15px;
+}
+
+footer a{
+    color:#b7c8da;
+    display:block;
+    margin:8px 0;
+}
+
+footer a:hover{
+    color:var(--gold);
+}
+
+.copyright{
+    border-top:1px solid rgba(255,255,255,.1);
+    margin-top:35px;
+    padding-top:20px;
+    text-align:center;
+    font-size:13px;
+}
+
+/* ================= FLOAT BUTTONS ================= */
+
+.floating{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    z-index:999;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.floating a{
+    width:50px;
+    height:50px;
+    display:grid;
+    place-items:center;
+    border-radius:50%;
+    color:white;
+    font-weight:bold;
+    box-shadow:0 6px 18px rgba(0,0,0,.2);
+}
+
+.whatsapp{
+    background:#18a957;
+}
+
+.call{
+    background:#1261a0;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:900px){
+
+    .menu{
+        display:block;
+    }
+
+    .nav-links{
+        display:none;
+        position:absolute;
+        top:75px;
+        left:0;
+        width:100%;
+        padding:25px;
+        background:var(--dark);
+        flex-direction:column;
+    }
+
+    .nav-links.show{
+        display:flex;
+    }
+
+    .hero h1{
+        font-size:46px;
+    }
+
+    .quick-grid,
+    .steps,
+    .stats{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .about-grid,
+    .contact-grid{
+        grid-template-columns:1fr;
+    }
+
+    .feature-grid,
+    .program-grid,
+    .faculty-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .gallery-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr 1fr;
+    }
+}
+
+@media(max-width:600px){
+
+    section{
+        padding:65px 0;
+    }
+
+    .hero{
+        min-height:680px;
+    }
+
+    .hero h1{
+        font-size:37px;
+    }
+
+    .hero p{
+        font-size:16px;
+    }
+
+    .hero-info{
+        flex-direction:column;
+        gap:8px;
+    }
+
+    .btn{
+        width:100%;
+        text-align:center;
+    }
+
+    .btn-outline{
+        margin:10px 0 0;
+    }
+
+    .quick{
+        margin-top:20px;
+    }
+
+    .quick-grid,
+    .steps,
+    .stats,
+    .feature-grid,
+    .program-grid,
+    .faculty-grid,
+    .gallery-grid,
+    .footer-grid,
+    .form-grid{
+        grid-template-columns:1fr;
+    }
+
+    .section-title h2,
+    .about-content h2,
+    .cta h2{
+        font-size:30px;
+    }
+
+    .checks{
+        grid-template-columns:1fr;
+    }
+
+    .full{
+        grid-column:auto;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header>
+
+<div class="container">
+
+<nav>
+
+<a href="#home" class="logo">
+<span>LEAP</span> Academy
+</a>
+
+<button class="menu" onclick="toggleMenu()">☰</button>
+
+<div class="nav-links" id="navLinks">
+
+<a href="#home">Home</a>
+
+<a href="#about">About</a>
+
+<a href="#programs">Programs</a>
+
+<a href="#why">Why LEAP</a>
+
+<a href="#faculty">Faculty</a>
+
+<a href="#admissions">Admissions</a>
+
+<a href="#gallery">Gallery</a>
+
+<a href="#contact">Contact</a>
+
+<a href="#admission-form" class="apply">
+Apply Now
+</a>
+
+</div>
+
+</nav>
+
+</div>
+
+</header>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero" id="home">
+
+<div class="container">
+
+<div class="hero-content">
+
+<div class="hero-tag">
+LEAP ACADEMY BUREWALA
+</div>
+
+<h1>
+Shaping A
+<span>Brighter Future</span>
+Through Education
+</h1>
+
+<p>
+LEAP Academy provides quality education, academic guidance,
+test preparation and student development opportunities from
+primary education to professional entry-test preparation.
+</p>
+
+<a href="#admission-form" class="btn btn-primary">
+Apply Now
+</a>
+
+<a href="#programs" class="btn btn-outline">
+Explore Programs
+</a>
+
+<div class="hero-info">
+
+<span>📍 Burewala, Punjab</span>
+
+<span>📚 Quality Education</span>
+
+<span>🎓 Student Development</span>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= QUICK CARDS ================= -->
+
+<div class="quick">
+
+<div class="container quick-grid">
+
+<div class="card">
+
+<div class="icon">📚</div>
+
+<h3>Quality Education</h3>
+
+<p>
+Focused academic learning and student support.
+</p>
+
+</div>
+
+<div class="card">
+
+<div class="icon">👨‍🏫</div>
+
+<h3>Qualified Faculty</h3>
+
+<p>
+Experienced and professional teaching environment.
+</p>
+
+</div>
+
+<div class="card">
+
+<div class="icon">🎯</div>
+
+<h3>Test Preparation</h3>
+
+<p>
+Preparation for academic and entry tests.
+</p>
+
+</div>
+
+<div class="card">
+
+<div class="icon">🏆</div>
+
+<h3>Student Success</h3>
+
+<p>
+Helping students achieve their educational goals.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ================= ABOUT ================= -->
+
+<section id="about">
+
+<div class="container about-grid">
+
+<div class="about-image">
+
+<img
+src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1000&q=85"
+alt="LEAP Academy students">
+
+</div>
+
+<div class="about-content">
+
+<small>ABOUT LEAP ACADEMY</small>
+
+<h2>
+Education With Purpose
+</h2>
+
+<p>
+LEAP Academy is an educational institution offering
+academic education, evening coaching, entry-test preparation,
+competitive exam preparation, foreign test preparation,
+language learning and publications.
+</p>
+
+<p>
+LEAP's programs range from primary and middle education
+through higher secondary education and professional
+entry-test preparation.
+</p>
+
+<div class="checks">
+
+<div class="check">Experienced Faculty</div>
+
+<div class="check">Conceptual Study</div>
+
+<div class="check">Regular Tests</div>
+
+<div class="check">Student Counseling</div>
+
+<div class="check">Digital Classrooms</div>
+
+<div class="check">Parent Teacher Meetings</div>
+
+</div>
+
+<a href="#programs" class="btn btn-primary">
+Explore Programs
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= WHY LEAP ================= -->
+
+<section id="why">
+
+<div class="container">
+
+<div class="section-title">
+
+<small>WHY LEAP</small>
+
+<h2>
+Why Choose LEAP Academy?
+</h2>
+
+<p>
+LEAP focuses on quality assurance, student care,
+teaching methodology and academic development.
+</p>
+
+</div>
+
+<div class="feature-grid">
+
+<div class="feature">
+
+<div class="icon">✅</div>
+
+<h3>Quality Assurance</h3>
+
+<p>
+A structured quality assurance approach supports
+academic and campus standards.
+</p>
+
+</div>
+
+<div class="feature">
+
+<div class="icon">❤️</div>
+
+<h3>Student Care & Counseling</h3>
+
+<p>
+Student care and counseling helps students and parents
+with their educational needs.
+</p>
+
+</div>
+
+<div class="feature">
+
+<div class="icon">👨‍🏫</div>
+
+<h3>Professional Faculty</h3>
+
+<p>
+LEAP emphasizes qualified, experienced and professionally
+trained teachers.
+</p>
+
+</div>
+
+<div class="feature">
+
+<div class="icon">📝</div>
+
+<h3>Notes & Tests</h3>
+
+<p>
+Research-based notes, tests and assignments support
+students in exam preparation.
+</p>
+
+</div>
+
+<div class="feature">
+
+<div class="icon">💻</div>
+
+<h3>Digital Classrooms</h3>
+
+<p>
+Technology-supported learning facilities are part of
+the LEAP educational environment.
+</p>
+
+</div>
+
+<div class="feature">
+
+<div class="icon">🎓</div>
+
+<h3>Scholarships</h3>
+
+<p>
+Merit and need-based scholarship opportunities are
+offered according to applicable criteria.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= PROGRAMS ================= -->
+
+<section id="programs">
+
+<div class="container">
+
+<div class="section-title">
+
+<small>ACADEMIC PROGRAMS</small>
+
+<h2>
+Our Programs
+</h2>
+
+<p>
+Explore the academic and preparation programs offered
+by LEAP Academy.
+</p>
+
+</div>
+
+<div class="program-grid">
+
+<!-- PRIMARY -->
+
+<div class="program">
+
+<div class="program-image">
+
+<img
+src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=85"
+alt="Primary and middle">
+
+</div>
+
+<div class="program-content">
+
+<h3>
+Primary & Middle
+</h3>
+
+<p>
+Classes 1st to 8th with academic support,
+regular tests, activities and student care.
+</p>
+
+<a href="#contact" class="learn">
+Get Information →
+</a>
+
+</div>
+
+</div>
+
+<!-- MATRIC -->
+
+<div class="program">
+
+<div class="program-image">
+
+<img
+src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=900&q=85"
+alt="Matriculation">
+
+</div>
+
+<div class="program-content">
+
+<h3>
+Class 9th & 10th
+</h3>
+
+<p>
+Matriculation preparation with revision,
+tests, discussions and board examination support.
+</p>
+
+<a href="#contact" class="learn">
+Get Information →
+</a>
+
+</div>
+
+</div>
+
+<!-- INTERMEDIATE -->
+
+<div class="program">
+
+<div class="program-image">
+
+<img
+src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=900&q=85"
+alt="Intermediate">
+
+</div>
+
+<div class="program-content">
+
+<h3>
+Class XI & XII
+</h3>
+
+<p>
+F.Sc Pre-Medical, F.Sc Pre-Engineering and I.C.S
+higher secondary programs.
+</p>
+
+<a href="#contact" class="learn">
+Get Information →
+</a>
+
+</div>
+
+</div>
+
+<!-- ENTRY TEST -->
+
+<div class="program">
+
+<div class="program-image">
+
+<img
+src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=900&q=85"
+alt="Entry test preparation">
+
+</div>
+
+<div class="program-content">
+
+<h3>
+MDCAT / ECAT / NTS
+</h3>
+
+<p>
+Entry-test preparation for medical, engineering
+and other university admission tests.
+</p>
+
+<a href="#contact" class="learn">
+Get Information →
+</a>
+
+</div>
+
+</div>
+
+<!-- QURAN -->
+
+<div class="program">
+
+<div class="program-image">
+
+<img
+src="https://images.unsplash.com/photo-1609599006353-e629aaabfeae?auto=format&fit=crop&w=900&q=85"
+alt="Quran learning">
+
+</div>
+
+<div class="program-content">
+
+<h3>
+Nazra-e-Quran
+</h3>
+
+<p>
+Learning the proper method of Quran recitation
+with attention to Tajweed.
+</p>
+
+<a href="#contact" class="learn">
+Get Information →
+</a>
+
+</div>
+
+</div>
+
+<!-- ENGLISH -->
+
+<div class="program">
+
+<div class="program-image">
+
+<img
+src="https://images.unsplash.com/photo-1546410531-bb4caa6b424d?auto=format&fit=crop&w=900&q=85"
+alt="Spoken English">
+
+</div>
+
+<div class="program-content">
+
+<h3>
+Spoken English
+</h3>
+
+<p>
+English language learning designed to improve
+communication and language skills.
+</p>
+
+<a href="#contact" class="learn">
+Get Information →
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= ADMISSION ================= -->
+
+<section id="admissions">
+
+<div class="container">
+
+<div class="section-title">
+
+<small>ADMISSIONS</small>
+
+<h2>
+Start Your LEAP Journey
+</h2>
+
+<p>
+Take the first step toward your educational goals.
+</p>
+
+</div>
+
+<div class="steps">
+
+<div class="step">
+
+<div class="step-number">1</div>
+
+<h3>Contact</h3>
+
+<p>
+Contact the academy for current information.
+</p>
+
+</div>
+
+<div class="step">
+
+<div class="step-number">2</div>
+
+<h3>Choose Program</h3>
+
+<p>
+Select the program suitable for your needs.
+</p>
+
+</div>
+
+<div class="step">
+
+<div class="step-number">3</div>
+
+<h3>Apply</h3>
+
+<p>
+Submit your admission inquiry.
+</p>
+
+</div>
+
+<div class="step">
+
+<div class="step-number">4</div>
+
+<h3>Start Learning</h3>
+
+<p>
+Begin your educational journey.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= ADMISSION FORM ================= -->
+
+<section id="admission-form">
+
+<div class="container">
+
+<div class="section-title">
+
+<small>ONLINE INQUIRY</small>
+
+<h2>
+Admission Inquiry
+</h2>
+
+<p>
+Fill in the form and contact LEAP Academy to complete
+the official admission process.
+</p>
+
+</div>
+
+<form class="form" onsubmit="submitForm(event)">
+
+<div class="form-grid">
+
+<div class="form-group">
+
+<label>
+Student Name *
+</label>
+
+<input
+type="text"
+required
+placeholder="Enter student name">
+
+</div>
+
+<div class="form-group">
+
+<label>
+Father / Guardian Name *
+</label>
+
+<input
+type="text"
+required
+placeholder="Enter father/guardian name">
+
+</div>
+
+<div class="form-group">
+
+<label>
+Phone Number *
+</label>
+
+<input
+type="tel"
+required
+placeholder="03XX-XXXXXXX">
+
+</div>
+
+<div class="form-group">
+
+<label>
+Email
+</label>
+
+<input
+type="email"
+placeholder="example@email.com">
+
+</div>
+
+<div class="form-group">
+
+<label>
+Class
+</label>
+
+<select>
+
+<option>Select Class</option>
+
+<option>Primary</option>
+
+<option>Middle</option>
+
+<option>9th</option>
+
+<option>10th</option>
+
+<option>XI</option>
+
+<option>XII</option>
+
+</select>
+
+</div>
+
+<div class="form-group">
+
+<label>
+Program
+</label>
+
+<select>
+
+<option>Select Program</option>
+
+<option>Primary & Middle</option>
+
+<option>9th & 10th</option>
+
+<option>XI & XII</option>
+
+<option>MDCAT</option>
+
+<option>ECAT</option>
+
+<option>NTS</option>
+
+<option>Nazra-e-Quran</option>
+
+<option>Spoken English</option>
+
+</select>
+
+</div>
+
+<div class="form-group full">
+
+<label>
+Message
+</label>
+
+<textarea
+placeholder="Write your question..."></textarea>
+
+</div>
+
+<div class="form-group full">
+
+<button
+type="submit"
+class="btn btn-primary">
+
+Submit Inquiry
+
+</button>
+
+</div>
+
+</div>
+
+</form>
+
+</div>
+
+</section>
+
+<!-- ================= FACULTY ================= -->
+
+<section id="faculty">
+
+<div class="container">
+
+<div class="section-title">
+
+<small>FACULTY</small>
+
+<h2>
+Our Faculty
+</h2>
+
+<p>
+LEAP emphasizes experienced and professionally trained
+faculty members.
+</p>
+
+</div>
+
+<div class="faculty-grid">
+
+<div class="faculty">
+
+<div class="faculty-image">
+👨‍🏫
+</div>
+
+<div class="faculty-content">
+
+<h3>
+Academic Faculty
+</h3>
+
+<p>
+Professional teaching staff
+</p>
+
+</div>
+
+</div>
+
+<div class="faculty">
+
+<div class="faculty-image">
+👩‍🏫
+</div>
+
+<div class="faculty-content">
+
+<h3>
+Subject Specialists
+</h3>
+
+<p>
+Experienced academic guidance
+</p>
+
+</div>
+
+</div>
+
+<div class="faculty">
+
+<div class="faculty-image">
+👨‍🏫
+</div>
+
+<div class="faculty-content">
+
+<h3>
+Entry Test Faculty
+</h3>
+
+<p>
+Test preparation guidance
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= ACHIEVEMENTS ================= -->
+
+<section id="achievements">
+
+<div class="container">
+
+<div class="section-title">
+
+<small>LEAP NETWORK</small>
+
+<h2>
+Our Journey
+</h2>
+
+<p>
+LEAP's official website highlights its nationwide network,
+student success and educational services.
+</p>
+
+</div>
+
+<div class="stats">
+
+<div class="stat">
+
+<h3>7+</h3>
+
+<p>
+Campuses
+</p>
+
+</div>
+
+<div class="stat">
+
+<h3>100K+</h3>
+
+<p>
+Alumni Network
+</p>
+
+</div>
+
+<div class="stat">
+
+<h3>99%</h3>
+
+<p>
+Seats Secured in Universities
+</p>
+
+</div>
+
+<div class="stat">
+
+<h3>A+/A</h3>
+
+<p>
+Achieved by Every Second Student
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= GALLERY ================= -->
+
+<section id="gallery">
+
+<div class="container">
+
+<div class="section-title">
+
+<small>GALLERY</small>
+
+<h2>
+LEAP Learning Environment
+</h2>
+
+<p>
+Replace these sample images with official Burewala campus photos.
+</p>
+
+</div>
+
+<div class="gallery-grid">
+
+<div class="gallery-item">
+
+<img
+src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=85"
+alt="Classroom">
+
+</div>
+
+<div class="gallery-item">
+
+<img
+src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=85"
+alt="Students">
+
+</div>
+
+<div class="gallery-item">
+
+<img
+src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800&q=85"
+alt="Lecture">
+
+</div>
+
+<div class="gallery-item">
+
+<img
+src="https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?auto=format&fit=crop&w=800&q=85"
+alt="Campus">
+
+</div>
+
+<div class="gallery-item">
+
+<img
+src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=800&q=85"
+alt="Students learning">
+
+</div>
+
+<div class="gallery-item">
+
+<img
+src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=800&q=85"
+alt="University">
+
+</div>
+
+<div class="gallery-item">
+
+<img
+src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=800&q=85"
+alt="Class">
+
+</div>
+
+<div class="gallery-item">
+
+<img
+src="https://images.unsplash.com/photo-1564981797816-1043664bf78d?auto=format&fit=crop&w=800&q=85"
+alt="Students">
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= FAQ ================= -->
+
+<section>
+
+<div class="container">
+
+<div class="section-title">
+
+<small>FAQ</small>
+
+<h2>
+Frequently Asked Questions
+</h2>
+
+</div>
+
+<div class="faq">
+
+<div class="faq-item">
+
+<button class="faq-question">
+
+What programs does LEAP Academy offer?
+
+<span>+</span>
+
+</button>
+
+<div class="faq-answer">
+
+LEAP lists Primary & Middle, Class 9th & 10th,
+Class XI & XII, MDCAT/ECAT/NTS, Nazra-e-Quran
+and Spoken English among its academic programs.
+
+</div>
+
+</div>
+
+<div class="faq-item">
+
+<button class="faq-question">
+
+Does LEAP have a Burewala campus?
+
+<span>+</span>
+
+</button>
+
+<div class="faq-answer">
+
+Yes. LEAP's official website lists LEAP Burewala
+among its campuses.
+
+</div>
+
+</div>
+
+<div class="faq-item">
+
+<button class="faq-question">
+
+Which intermediate programs are available?
+
+<span>+</span>
+
+</button>
+
+<div class="faq-answer">
+
+The official program page lists F.Sc Pre-Medical,
+F.Sc Pre-Engineering and I.C.S.
+
+</div>
+
+</div>
+
+<div class="faq-item">
+
+<button class="faq-question">
+
+Does LEAP offer entry-test preparation?
+
+<span>+</span>
+
+</button>
+
+<div class="faq-answer">
+
+Yes. LEAP lists MDCAT, ECAT and NTS preparation
+and describes preparation for several university
+and professional entry tests.
+
+</div>
+
+</div>
+
+<div class="faq-item">
+
+<button class="faq-question">
+
+How can I get current fee information?
+
+<span>+</span>
+
+</button>
+
+<div class="faq-answer">
+
+Contact the Burewala campus directly for current
+fees, schedules and admission requirements.
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= CTA ================= -->
+
+<section class="cta">
+
+<div class="container">
+
+<h2>
+Take Your Next LEAP
+</h2>
+
+<p>
+Contact LEAP Academy Burewala for current admission
+and program information.
+</p>
+
+<a
+href="tel:+923016509222"
+class="btn"
+style="background:#06284d;color:white;">
+
+Call Burewala Campus
+
+</a>
+
+</div>
+
+</section>
+
+<!-- ================= CONTACT ================= -->
+
+<section id="contact">
+
+<div class="container">
+
+<div class="section-title">
+
+<small>CONTACT</small>
+
+<h2>
+Contact LEAP Burewala
+</h2>
+
+<p>
+Get in touch with the campus for current information.
+</p>
+
+</div>
+
+<div class="contact-grid">
+
+<div class="contact-box">
+
+<h3>
+LEAP Academy Burewala
+</h3>
+
+<div class="contact-info">
+
+<strong>📍 Address</strong>
+
+4-C College Road,
+Burewala, Vehari, Punjab, Pakistan
+
+</div>
+
+<div class="contact-info">
+
+<strong>📞 Burewala Campus</strong>
+
++92 301 6509222
+
+</div>
+
+<div class="contact-info">
+
+<strong>🌐 Website</strong>
+
+leap.com.pk
+
+</div>
+
+<div class="contact-info">
+
+<strong>📧 Email</strong>
+
+[info@leap.com.pk](mailto:info@leap.com.pk)
+
+</div>
+
+<div class="contact-info">
+
+<strong>🏫 Campus</strong>
+
+LEAP Burewala
+
+</div>
+
+</div>
+
+<iframe
+class="map"
+src="https://www.google.com/maps?q=4-C%20College%20Road%20Burewala%20Pakistan&output=embed"
+loading="lazy">
+</iframe>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<div class="container">
+
+<div class="footer-grid">
+
+<div>
+
+<div class="logo">
+
+<span>LEAP</span> Academy
+
+</div>
+
+<p style="margin-top:15px;">
+
+Shaping a sustainable future through education.
+
+</p>
+
+</div>
+
+<div>
+
+<h3>
+Quick Links
+</h3>
+
+<a href="#home">Home</a>
+
+<a href="#about">About</a>
+
+<a href="#programs">Programs</a>
+
+<a href="#admissions">Admissions</a>
+
+</div>
+
+<div>
+
+<h3>
+Explore
+</h3>
+
+<a href="#why">Why LEAP</a>
+
+<a href="#faculty">Faculty</a>
+
+<a href="#gallery">Gallery</a>
+
+<a href="#contact">Contact</a>
+
+</div>
+
+<div>
+
+<h3>
+Burewala Campus
+</h3>
+
+<p>
+4-C College Road,
+Burewala, Vehari,
+Punjab, Pakistan
+</p>
+
+<p style="margin-top:8px;">
+📞 +92 301 6509222
+</p>
+
+</div>
+
+</div>
+
+<div class="copyright">
+
+© 2026 LEAP Academy Burewala.
+All Rights Reserved.
+
+</div>
+
+</div>
+
+</footer>
+
+<!-- ================= FLOATING BUTTONS ================= -->
+
+<div class="floating">
+
+<a
+class="whatsapp"
+href="https://wa.me/923016509222"
+target="_blank">
+
+WA
+
+</a>
+
+<a
+class="call"
+href="tel:+923016509222">
+
+☎
+
+</a>
+
+</div>
+
+<script>
+
+/* MOBILE MENU */
+
+function toggleMenu(){
+
+    document
+    .getElementById("navLinks")
+    .classList
+    .toggle("show");
+
+}
+
+
+/* CLOSE MOBILE MENU */
+
+document
+.querySelectorAll(".nav-links a")
+.forEach(function(link){
+
+    link.addEventListener("click",function(){
+
+        document
+        .getElementById("navLinks")
+        .classList
+        .remove("show");
+
+    });
+
+});
+
+
+/* FAQ */
+
+document
+.querySelectorAll(".faq-question")
+.forEach(function(button){
+
+    button.addEventListener("click",function(){
+
+        const item =
+        button.parentElement;
+
+        const icon =
+        button.querySelector("span");
+
+        item.classList.toggle("active");
+
+        if(item.classList.contains("active")){
+
+            icon.textContent="−";
+
+        }else{
+
+            icon.textContent="+";
+
+        }
+
+    });
+
+});
+
+
+/* FORM */
+
+function submitForm(event){
+
+    event.preventDefault();
+
+    alert(
+        "Thank you! Your admission inquiry has been submitted. Please contact LEAP Academy Burewala to complete the official admission process."
+    );
+
+    event.target.reset();
+
+}
+
+</script>
+
+</body>
+</html>
